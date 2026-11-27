@@ -1,6 +1,6 @@
 # Third-party notices
 
-## gdp-wired 0.30.1
+## gdp-wired 0.62.0
 
 The generated policy kernels contain runtime helpers emitted by
 [gdp-wired](https://github.com/monotykamary/gdp-wired),

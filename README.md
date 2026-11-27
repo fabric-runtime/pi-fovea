@@ -639,7 +639,7 @@ It runs the shared u32-limb Poisson core without the Float64 candidate solver;
 check `withinTolerance` before using its result. The existing fast and candidate-
 verification APIs remain compatible. See [the exact sparse heat core](docs/exact-heat.md).
 
-Development checks use **gdp-wired 0.30.1**, pinned in devDependencies. See
+Development checks use **gdp-wired 0.62.0**, pinned in devDependencies. See
 [laws, proof boundaries, and numerical certificates](docs/proofs.md). No Bend
 compiler is required. Production executes committed JavaScript generated from
 checked disclosure, accounting, basis, semaphore, capacity, lease, focus, and

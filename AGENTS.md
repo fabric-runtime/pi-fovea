@@ -93,7 +93,7 @@ corpus scripts as directly executable Node ESM where appropriate.
 all required laws. Never weaken a law to make a proof pass. After changing proof
 sources, the ABI, bridge, or adapters: `bun run proofs:generate`, review generated
 JS, then `bun run check:fast`. Do not hand-edit `src/verified/generated/`.
-gdp-wired is pinned to 0.30.1. Require proven && checked; unproved foreign facts,
+gdp-wired is pinned to 0.62.0. Require proven && checked; unproved foreign facts,
 effectful proof imports, and escaping local imports are forbidden. Installed
 Fovea loads only generated JavaScript, never the prover. See `docs/proofs.md`
 for executed policies, exact scalar certificates, and remaining numerical gaps.

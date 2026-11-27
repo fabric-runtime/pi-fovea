@@ -144,7 +144,7 @@ try {
   verifyPortMap(root);
   const metadata = {
     version: 3,
-    toolchain: { gdpWired: "0.30.1", esbuild, typescript: ts.version, prettier },
+    toolchain: { gdpWired: "0.62.0", esbuild, typescript: ts.version, prettier },
     inputs: hashes(sources()),
   };
   if (mode === "--artifact") {
@@ -158,8 +158,8 @@ try {
     );
   } else {
     const packagePath = fileURLToPath(import.meta.resolve("gdp-wired/package.json"));
-    if (JSON.parse(readFileSync(packagePath, "utf8")).version !== "0.30.1")
-      throw new Error("Expected gdp-wired 0.30.1");
+    if (JSON.parse(readFileSync(packagePath, "utf8")).version !== "0.62.0")
+      throw new Error("Expected gdp-wired 0.62.0");
     const { checkLaws, compileKernel } = await import("./compile-gdp.ts");
     const count = checkLaws(root);
     const files = await compileKernel(root);

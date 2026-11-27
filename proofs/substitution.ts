@@ -20,8 +20,10 @@ export function bindExpression(
     case "min":
     case "max":
     case "prod":
+    case "tup":
       return { ...e, a: bindExpression(e.a, vars, bound), b: bindExpression(e.b, vars, bound) };
     case "mul":
+    case "proj":
       return { ...e, a: bindExpression(e.a, vars, bound) };
     case "get":
       return { ...e, key: bindExpression(e.key, vars, bound) };

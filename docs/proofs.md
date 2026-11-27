@@ -1,6 +1,6 @@
 # Proofs, executable policies, and numerical certificates
 
-Fovea uses **gdp-wired 0.30.1**, an exact-pinned development dependency.
+Fovea uses **gdp-wired 0.62.0**, an exact-pinned development dependency.
 There is no Bend compiler dependency. Bend-language extraction remains supported.
 An optional independent development checks stronger abstract numerical models
 with Lean 4.19.0 and pinned mathlib. Neither development, packaging nor the
@@ -55,7 +55,9 @@ sources are excluded from formatting because their text and positions are test d
 symbolic functions. Independent specifications are in `proofs/laws.ts` and
 `limbLaws` in `proofs/limbs.ts`. The exact functions
 being proved are passed to gdp-wired's `compileJs`; no handwritten alternate
-implementation supplies the policy result. Every proof must be both `proven`
+implementation supplies the policy result. The bridge drops only top-level
+`$` helper constants a machine never reads (gdp-wired emits
+`$wordDivisionValue` into every module). Every proof must be both `proven`
 and `checked`. The gate rejects unexpected assumptions and checks the complete
 required law inventory against `proofs/ledger.json`.
 

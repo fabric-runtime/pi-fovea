@@ -119,7 +119,7 @@
     "@earendil-works/pi-tui": "1.5.0",
     "@types/node": "^22.0.0",
     "esbuild": "^0.28.1",
-    "gdp-wired": "0.30.1",
+    "gdp-wired": "0.62.0",
     "knip": "^6.32.0",
     "prettier": "3.9.10",
     "tsx": "^4.19.0",

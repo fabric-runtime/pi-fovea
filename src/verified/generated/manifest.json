@@ -1,7 +1,7 @@
 {
   "version": 3,
   "toolchain": {
-    "gdpWired": "0.30.1",
+    "gdpWired": "0.62.0",
     "esbuild": "0.28.1",
     "typescript": "5.9.3",
     "prettier": "3.9.10"
@@ -36,7 +36,7 @@
     "proofs/runtime/streams.ts": "368164b9ff73b9a286e85a770d90c414684122423ce6c754de7bd4857ceb2e7f",
     "proofs/series.ts": "70d09a699e7d36d9f372974b7cf22dc8c9c49540fd84bd413728fb0e62ed8146",
     "proofs/streams.ts": "70c873dead42451545f1128a82e73334b0eb1b5cb6f736a52b08d8f958fb3305",
-    "proofs/substitution.ts": "559cbb4b17ef2aa6e477ebe949dd6cbd8700d09588a39fead4ca691b1f54aba6",
+    "proofs/substitution.ts": "35ab232a2b66e6463a1d7063a5a714ef357669b9f892dc4b043d31df48ab4ad1",
     "proofs/taylor-tail.ts": "b3df7d7d13f5861fa01421479085c92753bda11b864f9995c19aebf7b2eaf89d",
     "proofs/transport.ts": "e6fdd83e1df50f0c2fabd6d297e6e1ffe61d1b2ab7e2dac8050ad7e5f3c7f31e",
     "proofs/types.ts": "26cf500e829952ec14b73df0ce94d86caa8c2db456203584680462518c0e510f",
@@ -47,12 +47,12 @@
     "scripts/check-operator-identity.ts": "c1448072b03167c7aa64f10877eab5227c4080ac2e0b96121042e6169523c918",
     "scripts/check-operators.ts": "7a6ce9156afb48398efcd0ad5b5e9290e576aeda1c7be0b0e4b7d72cea6881cb",
     "scripts/check-ports.ts": "2fd0f3c073cb6c074196b835165454a75d9c7c6b158b78f91898920364a906c9",
-    "scripts/check-proofs.ts": "d74c1ca58cada962a3281ff3194bc75160cccbd6c98f20e0fe144caa0429e119",
+    "scripts/check-proofs.ts": "3d12c329eabbf4e6f1fa91f68d97558915fd9d8b29a4bdbfd02c07557da263b8",
     "scripts/check-residual.ts": "66be7321c46d522214507f32415a034e70f0bb335408d86ca14f1acee806e919",
     "scripts/check-series.ts": "793892ec7f7c6fca669aad278072b490db69989f07b5571bd38baab8467e06a5",
     "scripts/check-streams.ts": "9923282fcf4fea8477a3b43c31832eef79919386657e576e125a6b78cc210df1",
     "scripts/check-transport.ts": "bc7d5e7aa8ebabc76fdeb6c6334376da63cef0f2f139f0a8778966b3ff8c4444",
-    "scripts/compile-gdp.ts": "b193ee5bb3e611f974dd971a3a3146ce30a270761b5216643ece104435b24363",
+    "scripts/compile-gdp.ts": "ebb8e6018f190ff4c5840d6a9271d5daeec822de46c012522afb68593bfad440",
     "scripts/parse-source.ts": "96b1ef82e461421bac050804533dfc7ac8791d85b4798277a0d12e04ba849a5e",
     "scripts/prove-polynomial.ts": "675572cbf74c0ffb1e2fb7fc733077ccfd47d08c3570d44667d9a8e9398da869",
     "src/core/disclosure.ts": "58287d52adc7c34cc51e429e997f83524f0cac0e76ec29ed9958b191cbe0b745",
@@ -68,13 +68,13 @@
     "src/verified/policy.ts": "a435a7b8bcdc6973bea0b496096ba2fa0a3d4f27c72d6cd5152efe6c0346d985"
   },
   "outputs": {
-    "src/verified/generated/kernel.js": "39c30cc71edff1cfe7b62715c293f1a6b881ac7a20911ce466e45090782ba74e",
+    "src/verified/generated/kernel.js": "862d058d210620949d1b8b8eb670cdc7f83366045044e6a56d8a6bf2d1b9ffeb",
     "src/verified/generated/kernel.d.ts": "3622e9689212a9f622efc84683907df4e77b60dc4cc94e685cfa551d62be4e94",
-    "src/verified/generated/control.js": "feae0f18f260c969703f152cfbf76941de961c288eef227f13bfaf9dd0112188",
+    "src/verified/generated/control.js": "33fa0aea2e27495388d645ebcfaef17008acf65f8e3407bfb84a5d72b02ded64",
     "src/verified/generated/control.d.ts": "aa654d8c6f99d0b13a371f8eadd3eeb5d8c054eb4286df9625a7121f35efe098",
-    "src/verified/generated/limbs.js": "84706b5d7f19eb5c0de206463af3507b8d42448d6d3255626ba763a58d325ca8",
+    "src/verified/generated/limbs.js": "eb0578bec2c57dcf4ecefe9e42446f7d9a385a0c28cbadf1acad05f9ef9380ab",
     "src/verified/generated/limbs.d.ts": "fa7e859600c14f87c6aae467895af6eda69c750711a136c0983326ab64166646",
-    "src/verified/generated/streams.js": "3464e2e9a589912d823edbadc7571d093bf8078beaf95ce5e0f4d2894250436a",
+    "src/verified/generated/streams.js": "c6c03357396c320543327ac5532f3d46105f2cf8eb2760f8ec95d82bbbb1c810",
     "src/verified/generated/streams.d.ts": "462442e1aa09726f1d3ceb7c491aad9409f2e3e2e7c22182a11b16a8f7724cbf"
   }
 }
