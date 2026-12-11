@@ -14,7 +14,7 @@ import {
 it.each(["augment", "replace"])(
   "Pi 1.5 loads %s mode, preserves callable tools and runs nested grep middleware",
   async (grepMode) => {
-    expect(VERSION).toBe("1.5.0");
+    expect(VERSION).toBe("1.9.1");
     const root = await mkdtemp(join(tmpdir(), "fovea-pi1-"));
     const agentDir = join(root, "agent");
     await mkdir(agentDir);
