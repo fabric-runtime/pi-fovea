@@ -1,6 +1,6 @@
 {
   "name": "pi-fovea",
-  "version": "0.33.4",
+  "version": "0.33.5",
   "description": "Token-budgeted repo mapping for agent sessions: foveated heat diffusion over a cross-language code graph, with progressive disclosure.",
   "type": "module",
   "license": "MIT",
@@ -115,8 +115,8 @@
     "format:check": "prettier --check \"{src,tests,scripts,proofs}/**/*.{ts,mjs}\" \"*.ts\" \"*.json\""
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.9.1",
-    "@earendil-works/pi-tui": "1.9.1",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@earendil-works/pi-tui": "1.10.0",
     "@types/node": "^22.0.0",
     "esbuild": "^0.28.1",
     "gdp-wired": "0.62.0",
